@@ -1,0 +1,5 @@
+# Libraries
+
+- react-beautiful-dnd : for drag and drop functionality
+- ant : for avatars
+- styled-components : popular css in javascript library that allows to write css inside React component using javascript syntax
